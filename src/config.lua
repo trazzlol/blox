@@ -5,7 +5,7 @@
 local BloxUI = ...
 
 local Config = {
-    Title = "BloxxerHub • V2.3.5",
+    Title = "BloxxerHub • V2.3.6",
     Logo = "138817205220585",
 
     UI = {
