@@ -5,7 +5,7 @@
 local BloxUI = ...
 
 local Config = {
-    Title = "BloxxerHub • V2.3.6",
+    Title = "BloxxerHub • V2.3.7",
     Logo = "138817205220585",
 
     UI = {
@@ -25,7 +25,7 @@ local Config = {
         Separator = "   |   ",             -- Separator between messages
         Messages = {
             "Welcome to BloxxerHub!",
-            "Update 2.3.1: Join the discord for changelog!",
+            "Update 2.3.7: Join the discord for changelog!",
             "More planned soon!",
             "have fun!",
         }
