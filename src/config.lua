@@ -6,12 +6,12 @@ local BloxUI = ...
 
 local Config = {
     Title = "BloxxerHub • V2.3.8",
-    Logo = "138817205220585",
+    Logo = "105962959188216",
 
     UI = {
         LibraryUrl = "https://raw.githubusercontent.com/TristyMP4/BloxLib/refs/heads/main/BloxUI.luau",
         FeatureSearch = true,
-        SettingsPosition = "Top", -- built-in settings: "Top" or "Bottom"
+        SettingsPosition = "Bottom", -- built-in settings: "Top" or "Bottom"
     },
 
     -- News Ticker Settings
@@ -25,7 +25,7 @@ local Config = {
         Separator = "   |   ",             -- Separator between messages
         Messages = {
             "Welcome to BloxxerHub!",
-            "Update 2.3.7: Join the discord for changelog!",
+            "Update 2.3.1: Join the discord for changelog!",
             "More planned soon!",
             "have fun!",
         }

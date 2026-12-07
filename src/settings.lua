@@ -1,7 +1,5 @@
 local VibeUI, Tabs = ...
 
--- Any error in this file kills core.lua before Jnkie runs the game script (blank Game tab),
--- and some executors (e.g. Opiumware) throw on restricted services - so fetch them safely.
 local function safeService(name)
     local ok, svc = pcall(game.GetService, game, name)
     return ok and svc or nil
@@ -83,6 +81,10 @@ local function setNativeIdleConnections(enabled)
             end
         end
     end)
+end
+
+if Tabs.Main and type(Tabs.Main.SetSettingsPosition) == "function" then
+    Tabs.Main:SetSettingsPosition("Bottom")
 end
 
 local HubSection = Tabs.Main:Section({ Name = "Hub Settings", Side = 2 })
